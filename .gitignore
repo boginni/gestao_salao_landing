@@ -77,3 +77,5 @@ env.json
 hosting.*
 firebase_options.dart
 secrets/*
+# Secrets: kept in secrets/ and in the app's encrypted store, never in git
+secrets/
