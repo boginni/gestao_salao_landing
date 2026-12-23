@@ -1,0 +1,78 @@
+{
+  "hero": {
+    "title": "Run your salon, and issue every invoice with confidence",
+    "subtitle": "Gestão Salão brings the schedule, clients, services, products, team and finances of one or more salons into one place. It is being built now, one piece at a time."
+  },
+  "showcases": [
+    {
+      "icon": "invoice",
+      "title": "Invoices you can follow step by step",
+      "description": "Every invoice keeps its history: each step, who took it, when, and a copy of the data at that moment. If something goes wrong, you see exactly where. Connection to the tax system is coming next."
+    },
+    {
+      "icon": "salons",
+      "title": "One account, every salon",
+      "description": "Manage several salons, like one company at two addresses. Each salon has its own space, and each person sees only the salons they work in."
+    },
+    {
+      "icon": "screens",
+      "title": "From the phone to the ultra-wide monitor",
+      "description": "Laid out for phones, tablets, desktops and wide and ultra-wide screens, on the web, Android, iOS, Windows, macOS and Linux."
+    },
+    {
+      "icon": "languages",
+      "title": "In your language",
+      "description": "English, Portuguese, Spanish and French, with light and dark themes chosen for readable contrast."
+    }
+  ],
+  "features": {
+    "title": "What it is being built to do",
+    "items": [
+      {
+        "icon": "schedule",
+        "title": "Schedule",
+        "description": "Each worker's day, at a glance."
+      },
+      {
+        "icon": "clients",
+        "title": "Clients",
+        "description": "Who they are and what they had done."
+      },
+      {
+        "icon": "services",
+        "title": "Services",
+        "description": "What the salon offers, with prices and duration."
+      },
+      {
+        "icon": "products",
+        "title": "Products",
+        "description": "What is sold and what is in stock."
+      },
+      {
+        "icon": "workers",
+        "title": "Team",
+        "description": "Who works where, and what each person can see."
+      },
+      {
+        "icon": "invoice",
+        "title": "Financial",
+        "description": "Sales and invoices, each with its full history."
+      },
+      {
+        "icon": "dashboard",
+        "title": "Dashboard",
+        "description": "Only the numbers that lead to an action."
+      },
+      {
+        "icon": "admin",
+        "title": "Admin",
+        "description": "Salons, accounts and permissions."
+      }
+    ]
+  },
+  "install": {
+    "title": "Where it runs",
+    "description": "Gestão Salão is still being built and isn't available yet. Each platform gets its link here when it is ready."
+  },
+  "footer": "Gestão Salão, made by Brunno França."
+}

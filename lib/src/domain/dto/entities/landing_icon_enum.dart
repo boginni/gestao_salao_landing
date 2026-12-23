@@ -1,0 +1,15 @@
+enum LandingIconEnum {
+  invoice,
+  audit,
+  salons,
+  screens,
+  languages,
+  dashboard,
+  schedule,
+  clients,
+  services,
+  products,
+  workers,
+  admin,
+  other,
+}

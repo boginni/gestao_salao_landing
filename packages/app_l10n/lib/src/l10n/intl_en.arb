@@ -1,0 +1,25 @@
+{
+    "locale_name": "English",
+    "locale": "EN",
+    "gestao_salao": "Gestão Salão",
+    "language": "Language",
+    "switch_to_the_light_theme": "Switch to the light theme",
+    "switch_to_the_dark_theme": "Switch to the dark theme",
+    "features": "Features",
+    "platforms": "Platforms",
+    "see_where_it_runs": "See where it runs",
+    "coming_soon": "Coming soon",
+    "open_in_the_browser": "Open in the browser",
+    "download": "Download",
+    "version_x": "Version {x}",
+    "@version_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "visit_the_author_s_site": "Visit the author's site",
+    "could_not_load_the_page": "Could not load the page",
+    "try_again": "Try again"
+}

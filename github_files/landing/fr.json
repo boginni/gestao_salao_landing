@@ -1,0 +1,78 @@
+{
+  "hero": {
+    "title": "Gérez votre salon et émettez chaque facture en toute confiance",
+    "subtitle": "Gestão Salão réunit l'agenda, les clients, les prestations, les produits, l'équipe et les finances d'un ou plusieurs salons au même endroit. Il est en cours de construction, une partie à la fois."
+  },
+  "showcases": [
+    {
+      "icon": "invoice",
+      "title": "Des factures que vous suivez pas à pas",
+      "description": "Chaque facture garde son historique : chaque étape, qui l'a faite, quand, et une copie des données à ce moment-là. Si quelque chose ne va pas, vous voyez exactement où. La connexion au système fiscal arrive ensuite."
+    },
+    {
+      "icon": "salons",
+      "title": "Un compte, tous vos salons",
+      "description": "Gérez plusieurs salons, comme une entreprise à deux adresses. Chaque salon a son propre espace, et chaque personne ne voit que les salons où elle travaille."
+    },
+    {
+      "icon": "screens",
+      "title": "Du téléphone à l'écran ultra-large",
+      "description": "Conçu pour les téléphones, tablettes, ordinateurs et écrans larges et ultra-larges, sur le web, Android, iOS, Windows, macOS et Linux."
+    },
+    {
+      "icon": "languages",
+      "title": "Dans votre langue",
+      "description": "Français, anglais, portugais et espagnol, avec des thèmes clair et sombre au contraste lisible."
+    }
+  ],
+  "features": {
+    "title": "Ce qu'il est conçu pour faire",
+    "items": [
+      {
+        "icon": "schedule",
+        "title": "Agenda",
+        "description": "La journée de chaque professionnel, d'un coup d'œil."
+      },
+      {
+        "icon": "clients",
+        "title": "Clients",
+        "description": "Qui ils sont et ce qu'ils ont fait faire."
+      },
+      {
+        "icon": "services",
+        "title": "Prestations",
+        "description": "Ce que propose le salon, avec prix et durée."
+      },
+      {
+        "icon": "products",
+        "title": "Produits",
+        "description": "Ce qui est vendu et ce qui est en stock."
+      },
+      {
+        "icon": "workers",
+        "title": "Équipe",
+        "description": "Qui travaille où, et ce que chacun peut voir."
+      },
+      {
+        "icon": "invoice",
+        "title": "Finances",
+        "description": "Ventes et factures, chacune avec son historique complet."
+      },
+      {
+        "icon": "dashboard",
+        "title": "Tableau de bord",
+        "description": "Seulement les chiffres qui mènent à une action."
+      },
+      {
+        "icon": "admin",
+        "title": "Administration",
+        "description": "Salons, comptes et autorisations."
+      }
+    ]
+  },
+  "install": {
+    "title": "Où l'utiliser",
+    "description": "Gestão Salão est encore en construction et n'est pas encore disponible. Chaque plateforme aura son lien ici quand elle sera prête."
+  },
+  "footer": "Gestão Salão, créé par Brunno França."
+}

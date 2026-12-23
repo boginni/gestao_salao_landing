@@ -1,0 +1,30 @@
+{
+  "version": "0.1.0",
+  "author_url": "https://bfranca.dev",
+  "installs": [
+    {
+      "platform": "web",
+      "url": null
+    },
+    {
+      "platform": "android",
+      "url": null
+    },
+    {
+      "platform": "ios",
+      "url": null
+    },
+    {
+      "platform": "windows",
+      "url": null
+    },
+    {
+      "platform": "macos",
+      "url": null
+    },
+    {
+      "platform": "linux",
+      "url": null
+    }
+  ]
+}

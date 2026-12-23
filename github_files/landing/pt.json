@@ -1,0 +1,78 @@
+{
+  "hero": {
+    "title": "Gerencie seu salão e emita cada nota com segurança",
+    "subtitle": "O Gestão Salão reúne a agenda, os clientes, os serviços, os produtos, a equipe e o financeiro de um ou mais salões em um só lugar. Ele está sendo construído agora, uma parte de cada vez."
+  },
+  "showcases": [
+    {
+      "icon": "invoice",
+      "title": "Notas que você acompanha passo a passo",
+      "description": "Cada nota guarda seu histórico: cada etapa, quem fez, quando e uma cópia dos dados naquele momento. Se algo der errado, você vê exatamente onde. A conexão com o sistema da prefeitura vem a seguir."
+    },
+    {
+      "icon": "salons",
+      "title": "Uma conta, todos os salões",
+      "description": "Gerencie vários salões, como uma empresa com dois endereços. Cada salão tem seu próprio espaço, e cada pessoa vê só os salões em que trabalha."
+    },
+    {
+      "icon": "screens",
+      "title": "Do celular ao monitor ultrawide",
+      "description": "Pensado para celulares, tablets, computadores e telas largas e ultrawide, na web, Android, iOS, Windows, macOS e Linux."
+    },
+    {
+      "icon": "languages",
+      "title": "No seu idioma",
+      "description": "Português, inglês, espanhol e francês, com temas claro e escuro de contraste legível."
+    }
+  ],
+  "features": {
+    "title": "O que ele está sendo feito para fazer",
+    "items": [
+      {
+        "icon": "schedule",
+        "title": "Agenda",
+        "description": "O dia de cada profissional, num relance."
+      },
+      {
+        "icon": "clients",
+        "title": "Clientes",
+        "description": "Quem são e o que já fizeram."
+      },
+      {
+        "icon": "services",
+        "title": "Serviços",
+        "description": "O que o salão oferece, com preço e duração."
+      },
+      {
+        "icon": "products",
+        "title": "Produtos",
+        "description": "O que é vendido e o que há em estoque."
+      },
+      {
+        "icon": "workers",
+        "title": "Equipe",
+        "description": "Quem trabalha onde, e o que cada pessoa pode ver."
+      },
+      {
+        "icon": "invoice",
+        "title": "Financeiro",
+        "description": "Vendas e notas, cada uma com seu histórico completo."
+      },
+      {
+        "icon": "dashboard",
+        "title": "Painel",
+        "description": "Só os números que levam a uma ação."
+      },
+      {
+        "icon": "admin",
+        "title": "Administração",
+        "description": "Salões, contas e permissões."
+      }
+    ]
+  },
+  "install": {
+    "title": "Onde funciona",
+    "description": "O Gestão Salão ainda está sendo construído e não está disponível. Cada plataforma ganha seu link aqui quando estiver pronta."
+  },
+  "footer": "Gestão Salão, feito por Brunno França."
+}

@@ -1,0 +1,18 @@
+{
+    "locale_name": "Português",
+    "locale": "PT",
+    "gestao_salao": "Gestão Salão",
+    "language": "Idioma",
+    "switch_to_the_light_theme": "Mudar para o tema claro",
+    "switch_to_the_dark_theme": "Mudar para o tema escuro",
+    "features": "Recursos",
+    "platforms": "Plataformas",
+    "see_where_it_runs": "Veja onde funciona",
+    "coming_soon": "Em breve",
+    "open_in_the_browser": "Abrir no navegador",
+    "download": "Baixar",
+    "version_x": "Versão {x}",
+    "visit_the_author_s_site": "Visite o site do autor",
+    "could_not_load_the_page": "Não foi possível carregar a página",
+    "try_again": "Tentar novamente"
+}
